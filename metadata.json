@@ -1,0 +1,5 @@
+{
+  "name": "Claymation Fact Video Prompt Generator",
+  "description": "An application that generates creative and detailed prompts for creating claymation-style videos about interesting and little-known world facts using the Gemini API.",
+  "requestFramePermissions": []
+}
